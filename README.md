@@ -82,13 +82,8 @@ task-api/
 ├── README.md           # Project documentation
 ├── .gitignore          # Files excluded from version control
 │
-├── venv/               # Local Python virtual environment
-│
-└── Content/            # Local development screenshots and evidence
+└── venv/               # Local Python virtual environment 
 ```
-
-**Note:** The `venv/` directory and local screenshot archive are excluded from Git. They are not required to run the application.
-
 ---
 
 ## ⚙️ Installation and Setup
@@ -494,6 +489,14 @@ The CRUD lifecycle can be tested directly through the documentation interface:
 
 This sequence demonstrates the complete lifecycle of a task.
 
+### Swagger UI Screenshot
+
+The screenshot below is intended to show the API endpoints in the interactive Swagger UI.
+
+![Task API Swagger UI](docs/images/swagger-ui.png)
+
+**Evidence file:** Save your actual Swagger UI screenshot as `docs/images/swagger-ui.png` before publishing this README. The image must be committed to the repository so it appears on GitHub.
+
 ---
 
 ## 🧪 Testing and Verification
@@ -532,7 +535,19 @@ A successful request should return an HTTP 200 response and a JSON array contain
 
 The `-i` option displays the HTTP response headers alongside the response body.
 
-**Note:** The examples above describe the expected behaviour. Actual testing evidence and terminal output can be added to this section after the final verification.
+**Actual terminal evidence**
+
+The assignment requires the real output from a `curl -i` request. Run the command below while the API server is running, then replace the marked block with the complete output from your own terminal (including the HTTP response headers).
+
+```powershell
+curl.exe -i http://127.0.0.1:8000/tasks
+```
+
+```text
+PASTE YOUR ACTUAL curl.exe -i OUTPUT HERE
+```
+
+Do not submit the placeholder above as testing evidence. The response must be copied from a successful request to your running API.
 
 ---
 
@@ -609,13 +624,13 @@ The Swagger interface was used to test the API and explore its available operati
 
 **Key learning:** Making an API easier for other developers to understand, explore, and test.
 
-### Stage 6 — GitHub Publication
+### Stage 6 — Documentation and GitHub Publication
 
-The final stage focuses on preparing the project for public access.
+The final stage focused on preparing the project for public access.
 
-This includes:
+This included:
 
-- Preparing project documentation.
+- Preparing the project README.
 - Creating a dependency file.
 - Reviewing the Git history.
 - Creating a public GitHub repository.
@@ -629,7 +644,7 @@ This includes:
 
 Git was used throughout the development process to track changes and preserve meaningful milestones.
 
-The project contains the following six development commits:
+The repository contains seven meaningful commits covering the initial server setup, API development, documentation, and dependencies.
 
 | Stage | Commit Message |
 |---|---|
@@ -639,8 +654,9 @@ The project contains the following six development commits:
 | Stage 3 | `Stage 3: create with validation` |
 | Stage 4 | `Stage 4: full CRUD` |
 | Stage 5 | `Stage 5: Swagger UI` |
+| Stage 6 | `Stage 6: add project documentation and dependencies` |
 
-These commits represent the incremental development of the application, from initial server setup to complete CRUD functionality and interactive API documentation.
+These commits show the project's progress from initial server setup to complete CRUD functionality, interactive API documentation, and project documentation.
 
 ---
 
@@ -743,9 +759,13 @@ Developed as part of the **FlyRank AI Backend Engineering Internship — Week 2,
 
 ## 📜 Project Status
 
-The application has progressed through the six development stages, including implementation of CRUD operations and Swagger UI documentation.
+**Status: Completed**
 
-The final publication stage includes preparing the README, dependencies, and public GitHub repository.
+The Task API implementation and documentation are complete. The project has been published in a public GitHub repository:
+
+**Repository:** https://github.com/DataCrafter20/task-api
+
+The repository includes the FastAPI application, dependency file, README documentation, and Git development history. The required testing evidence (actual `curl -i` output and Swagger UI screenshot) should also be included in this repository before final assignment submission.
 
 **Built with Python, FastAPI, and a commitment to learning backend engineering one stage at a time.**
 
