@@ -109,7 +109,7 @@ The project was developed and tested using Python 3.14.6 on Windows 10.
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/DataCrafter20/task-api?utm_source=chatgpt.com
 ```
 
 Navigate into the project directory:
@@ -117,8 +117,6 @@ Navigate into the project directory:
 ```bash
 cd task-api
 ```
-
-Replace `https://github.com/DataCrafter20/task-api` with the actual repository URL.
 
 ### 2. Create a virtual environment
 
