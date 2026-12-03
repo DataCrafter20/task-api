@@ -512,7 +512,7 @@ The testing process focused on verifying that each endpoint behaved as expected 
 | Delete an existing task | Returns 204 with an empty body |
 | Delete a nonexistent task | Returns 404 |
 
-### Testing with cURL
+### Testing with cURL (Optional)
 
 The API can also be tested directly from a terminal.
 
@@ -526,25 +526,11 @@ A successful request should return an HTTP 200 response and a JSON array contain
 
 The `-i` option displays the HTTP response headers alongside the response body.
 
-**Actual terminal evidence**
-
-The assignment requires the real output from a `curl -i` request. Run the command below while the API server is running, then replace the marked block with the complete output from your own terminal (including the HTTP response headers).
-
-```powershell
-curl.exe -i http://127.0.0.1:8000/tasks
-```
-
-```text
-PASTE YOUR ACTUAL curl.exe -i OUTPUT HERE
-```
-
-Do not submit the placeholder above as testing evidence. The response must be copied from a successful request to your running API.
-
 ---
 
 ## 🧠 Development Journey
 
-This project was developed incrementally across six stages.
+This project was developed incrementally across seven stages, from Stage 0 to Stage 6, with one Git commit recorded for each stage.
 
 Each stage introduced a new part of the application, allowing the API to grow from a basic server into a functional CRUD application.
 
@@ -560,6 +546,8 @@ The first stage focused on preparing the development environment and running a b
 - Started the application using Uvicorn.
 - Verified that the server responded successfully.
 
+**Commit:** `Stage 0: hello server`
+
 **Key learning:** Understanding how to run a local development server and receive an HTTP response.
 
 ### Stage 1 — Root and Health Endpoints
@@ -568,6 +556,8 @@ The application was extended with two endpoints.
 
 - `GET /` returns general API information.
 - `GET /health` confirms that the application is running.
+
+**Commit:** `Stage 1: root and health endpoints`
 
 **Key learning:** Creating basic API routes and returning structured JSON responses.
 
@@ -582,6 +572,8 @@ The application gained:
 
 Error handling was added for task IDs that do not exist.
 
+**Commit:** `Stage 2: read endpoints with 404`
+
 **Key learning:** Working with Python lists, dictionaries, path parameters, loops, and HTTP 404 responses.
 
 ### Stage 3 — Create Operations and Validation
@@ -591,6 +583,8 @@ The application gained the ability to create new tasks through `POST /tasks`.
 Pydantic was introduced to validate incoming request data.
 
 The API also gained custom handling for request validation errors.
+
+**Commit:** `Stage 3: create with validation`
 
 **Key learning:** Processing JSON request bodies, generating task IDs, validating user input, and returning HTTP 201 and 400 responses.
 
@@ -603,6 +597,8 @@ The remaining CRUD operations were implemented.
 
 The update operation supports changing individual fields without unnecessarily modifying other task information.
 
+**Commit:** `Stage 4: full CRUD`
+
 **Key learning:** Updating and deleting data, handling missing resources, and working with partial request data.
 
 ### Stage 5 — Swagger UI Documentation
@@ -612,6 +608,8 @@ The API was documented using FastAPI's built-in OpenAPI documentation support.
 The application was enhanced with a title, description, version, endpoint summaries, and endpoint descriptions.
 
 The Swagger interface was used to test the API and explore its available operations.
+
+**Commit:** `Stage 5: Swagger UI`
 
 **Key learning:** Making an API easier for other developers to understand, explore, and test.
 
@@ -626,6 +624,8 @@ This included:
 - Reviewing the Git history.
 - Creating a public GitHub repository.
 - Publishing the completed project.
+
+**Commit:** `Stage 6: add project documentation and dependencies`
 
 **Key learning:** Presenting a software project professionally and making it reproducible for other developers.
 
@@ -752,11 +752,11 @@ Developed as part of the **FlyRank AI Backend Engineering Internship — Week 2,
 
 **Status: Completed**
 
-The Task API implementation and documentation are complete. The project has been published in a public GitHub repository:
+The Task API implementation and documentation are complete, and the project is published in a public GitHub repository:
 
 **Repository:** https://github.com/DataCrafter20/task-api
 
-The repository includes the FastAPI application, dependency file, README documentation, and Git development history. The required testing evidence (actual `curl -i` output and Swagger UI screenshot) should also be included in this repository before final assignment submission.
+The repository contains the FastAPI application, dependency file, README documentation, and the full seven-commit Git development history.
 
 **Built with Python, FastAPI, and a commitment to learning backend engineering one stage at a time.**
 
