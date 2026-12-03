@@ -488,15 +488,6 @@ The CRUD lifecycle can be tested directly through the documentation interface:
 6. Attempt to retrieve the deleted task to verify the 404 response.
 
 This sequence demonstrates the complete lifecycle of a task.
-
-### Swagger UI Screenshot
-
-The screenshot below is intended to show the API endpoints in the interactive Swagger UI.
-
-![Task API Swagger UI](docs/images/swagger-ui.png)
-
-**Evidence file:** Save your actual Swagger UI screenshot as `docs/images/swagger-ui.png` before publishing this README. The image must be committed to the repository so it appears on GitHub.
-
 ---
 
 ## 🧪 Testing and Verification
