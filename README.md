@@ -118,7 +118,7 @@ Navigate into the project directory:
 cd task-api
 ```
 
-Replace `YOUR_GITHUB_REPOSITORY_URL` with the actual repository URL.
+Replace `https://github.com/DataCrafter20/task-api` with the actual repository URL.
 
 ### 2. Create a virtual environment
 
