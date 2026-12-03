@@ -109,7 +109,7 @@ The project was developed and tested using Python 3.14.6 on Windows 10.
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/DataCrafter20/task-api?utm_source=chatgpt.com
+git clone https://github.com/DataCrafter20/task-api
 ```
 
 Navigate into the project directory:
